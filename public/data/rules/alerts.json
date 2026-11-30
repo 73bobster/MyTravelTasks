@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-23",
+ "generatedAt": "2026-11-30",
  "changed": {
   "portugal": {
    "updated": "2026-11-12",
@@ -11,6 +11,11 @@
    "change": "Removal of information about air traffic disruptions across the US",
    "checked": "2026-11-11"
   },
+  "mexico": {
+   "updated": "2026-11-24",
+   "change": "Updated information about travelling with children (‘Entry requirements’ page).",
+   "checked": "2026-11-11"
+  },
   "turkey": {
    "updated": "2026-11-18",
    "change": "Updated information about regional tensions (See ‘Warnings and insurance’ page).",
@@ -19,6 +24,11 @@
   "united-arab-emirates": {
    "updated": "2026-11-18",
    "change": "Updated information about regional tensions (See ‘Warnings and insurance’ page). ",
+   "checked": "2026-11-11"
+  },
+  "japan": {
+   "updated": "2026-11-30",
+   "change": "Updated information about pre-registering for immigration clearance and customs declaration (see ‘Visa requirements’ on 'Entry requirements’ page). ",
    "checked": "2026-11-11"
   }
  },
@@ -32,6 +42,6 @@
    "status": 404
   }
  ],
- "unknownLinks": 3,
+ "unknownLinks": 5,
  "adviceErrors": []
 }
