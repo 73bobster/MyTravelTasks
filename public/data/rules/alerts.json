@@ -1,9 +1,59 @@
 {
- "generatedAt": "2026-11-30",
+ "generatedAt": "2026-12-07",
  "changed": {
+  "spain": {
+   "updated": "2026-12-01",
+   "change": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+   "checked": "2026-11-11"
+  },
+  "france": {
+   "updated": "2026-12-01",
+   "change": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page). \r\n\r\n",
+   "checked": "2026-11-11"
+  },
+  "italy": {
+   "updated": "2026-12-01",
+   "change": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+   "checked": "2026-11-11"
+  },
   "portugal": {
-   "updated": "2026-11-12",
-   "change": "Removal of information on severe weather",
+   "updated": "2026-12-01",
+   "change": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+   "checked": "2026-11-11"
+  },
+  "greece": {
+   "updated": "2026-12-01",
+   "change": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+   "checked": "2026-11-11"
+  },
+  "germany": {
+   "updated": "2026-12-01",
+   "change": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page). ",
+   "checked": "2026-11-11"
+  },
+  "netherlands": {
+   "updated": "2026-12-01",
+   "change": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+   "checked": "2026-11-11"
+  },
+  "croatia": {
+   "updated": "2026-12-01",
+   "change": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page). \r\n\r\n",
+   "checked": "2026-11-11"
+  },
+  "malta": {
+   "updated": "2026-12-01",
+   "change": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
+   "checked": "2026-11-11"
+  },
+  "cyprus": {
+   "updated": "2026-12-01",
+   "change": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page). ",
+   "checked": "2026-11-11"
+  },
+  "ireland": {
+   "updated": "2026-12-01",
+   "change": "New information about Christmas markets, festive events and other large public gatherings that could be targets for terrorist attacks (‘Safety and security’ page).",
    "checked": "2026-11-11"
   },
   "usa": {
@@ -26,9 +76,19 @@
    "change": "Updated information about regional tensions (See ‘Warnings and insurance’ page). ",
    "checked": "2026-11-11"
   },
+  "egypt": {
+   "updated": "2026-12-04",
+   "change": "New information about recent cases of illness affecting British nationals returning from Egypt ('Health' page).",
+   "checked": "2026-11-11"
+  },
   "japan": {
    "updated": "2026-11-30",
    "change": "Updated information about pre-registering for immigration clearance and customs declaration (see ‘Visa requirements’ on 'Entry requirements’ page). ",
+   "checked": "2026-11-11"
+  },
+  "australia": {
+   "updated": "2026-12-04",
+   "change": "Updated information about heightened police presence at events commemorating Chanukah and the one-year anniversary of the Bondi terror attack (‘Warnings and insurance’ page).",
    "checked": "2026-11-11"
   }
  },
@@ -42,6 +102,6 @@
    "status": 404
   }
  ],
- "unknownLinks": 5,
+ "unknownLinks": 4,
  "adviceErrors": []
 }
