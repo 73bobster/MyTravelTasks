@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-15",
  "changed": {
   "spain": {
    "updated": "2026-12-01",
@@ -92,16 +92,7 @@
    "checked": "2026-11-11"
   }
  },
- "broken": [
-  {
-   "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
-   "label": "Turkish Ministry of Foreign Affairs: visa information for foreigners",
-   "rules": [
-    "turkey"
-   ],
-   "status": 404
-  }
- ],
- "unknownLinks": 4,
+ "broken": [],
+ "unknownLinks": 3,
  "adviceErrors": []
 }
